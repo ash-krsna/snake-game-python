@@ -1,0 +1,7 @@
+pygame-ce
+pygame_gui
+Pillow
+numpy
+opencv-python
+moderngl
+opensimplex
